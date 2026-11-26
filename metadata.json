@@ -1,0 +1,6 @@
+{
+  "name": "Sharma Ji Maker",
+  "description": "Premium Resume/CV and Marriage Biodata Maker with A4 PDF export, English and Hindi support, and MSD Studio WhatsApp QR contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

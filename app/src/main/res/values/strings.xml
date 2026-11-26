@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Sharma Ji Maker</string>
+    <string name="brand_presented_by">Presented by MSD Studio</string>
+    <string name="brand_credit">Designing and Developer Mayank Sharma</string>
+    <string name="brand_copyright">\@2026 MSD Studio. All Rights Reserved.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_resume">Resume</string>
+    <string name="nav_biodata">Bio Data</string>
+    <string name="nav_contact">Contact</string>
+    <string name="toggle_theme_desc">Switch Light or Dark Theme</string>
+    <string name="ganesh_invocation">॥ श्री गणेशाय नमः ॥</string>
+    <string name="download_a4_pdf">Download A4 PDF</string>
+    <string name="share_pdf">Share PDF</string>
+    <string name="open_pdf">Open PDF</string>
+</resources>
